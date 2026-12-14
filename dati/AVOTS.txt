@@ -1,0 +1,19 @@
+AVOTS
+
+Sākotnējais datu avots:
+https://archive.ics.uci.edu/dataset/9/auto+mpg
+
+CSV spoguļa repozitorijs:
+https://github.com/mwaskom/seaborn-data
+
+CSV fails:
+https://raw.githubusercontent.com/mwaskom/seaborn-data/master/mpg.csv
+
+Iegūšanas datums: 2026. gada 13. decembris.
+
+Izlases veidošana: no norādītā CSV faila tika lejupielādēta visa datu kopa,
+nevis veidota nejauša izlase. Oriģinālie kolonnu nosaukumi un vērtības tika
+saglabāti. Failā ir 398 datu rindas un 9 kolonnas; 6 horsepower vērtības ir
+tukšas. Dati lejupielādes failā netika tīrīti vai mainīti.
+
+Izveidotais fails: dati/auto-mpg.csv.

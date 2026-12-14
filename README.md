@@ -1,0 +1,38 @@
+# Auto MPG datu analīze
+
+Šis mācību projekts izmanto Auto MPG CSV datu kopu, lai parādītu datu tīrīšanu, vienkārša klasifikācijas modeļa apmācību un rezultātu interpretāciju. Tajā ir 398 automašīnu ieraksti un deviņas kolonnas. Neapstrādātais CSV fails mapē `dati/` tiek atstāts nemainīts.
+
+## Repozitorija saturs
+
+```text
+dati/
+  auto-mpg.csv        Neapstrādātais Auto MPG CSV
+  AVOTS.txt           Avota saites, lejupielādes datums un licences piezīmes
+01_tirisana.py        CSV pārbaude un tirs.csv izveide
+02_modelis.py         Modeļa apmācība un novērtēšana
+tirs.csv              Sakārtotie dati (ģenerē 01_tirisana.py)
+rezultati.md          Rezultātu skaidrojums un pašvērtējums
+requirements.txt      Python bibliotēku saraksts
+README.md             Šis apraksts
+```
+
+## Prasības
+
+- Python 3.10 vai jaunāks.
+- `scikit-learn` (instalējas kopā ar `requirements.txt`).
+- Pārējās izmantotās bibliotēkas ir Python standarta bibliotēkas.
+
+## Kā palaist
+
+Komandu piemērs Windows PowerShell vidē no repozitorija mapes:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe .\01_tirisana.py
+.\.venv\Scripts\python.exe .\02_modelis.py
+```
+
+Vispirms palaid tīrīšanas skriptu: tas nolasa `dati/auto-mpg.csv`, aizpilda sešas trūkstošās `horsepower` vērtības ar kolonnas mediānu un saglabā rezultātu `tirs.csv`. Pēc tam modeļa skripts klasificē automašīnas kā augstākas degvielas efektivitātes (vismaz 23 MPG) vai zemākas efektivitātes, kā arī izvada testa precizitāti, vairākuma klases bāzes līniju un divas svarīgākās pazīmes.
+
+Avota datu kopa un licences piezīmes ir [dati/AVOTS.txt](dati/AVOTS.txt); rezultātu skaidrojums un modeļa ierobežojumi ir [rezultati.md](rezultati.md).
